@@ -115,4 +115,3 @@ const Index = () => {
 }
 
 export default Index
-// 3:12:39
